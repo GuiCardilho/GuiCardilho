@@ -19,7 +19,6 @@ Desenvolvedor Full Stack em São Paulo, com experiência em sistemas de pagament
 ## Hoje
 
 - **Noktaro · Founder**: desenvolvimento de software sob encomenda, incluindo design e programação.
-- **ClickCannabis**: telemedicina. Sistemas para a operação e o atendimento, como o CRM e o chat ao vivo.
 - **FastPay Brasil**: subadquirente. APIs e integrações das plataformas de pagamentos white-label e de faturamento global.
 
 ## Processo
@@ -82,7 +81,6 @@ Full Stack Developer based in São Paulo, experienced in payment systems, integr
 **Today**
 
 - **Noktaro · Founder**: custom software development, including design and programming.
-- **ClickCannabis**: telemedicine. Systems for operations and customer service, such as the CRM and the live chat.
 - **FastPay Brasil**: payment sub-acquirer. APIs and integrations for the white-label payments and global billing platforms.
 
 **Process**
